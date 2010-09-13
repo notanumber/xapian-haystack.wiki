@@ -1,0 +1,7 @@
+In keeping with Haystack, xapian-haystack includes a full test suite.  To execute tests:
+
+<pre>
+cd xapian-haystack/tests
+export PYTHONPATH=`pwd`
+django-admin.py test tests --settings=tests.settings
+</pre>
