@@ -1,1 +1,3 @@
+xapian-haystack aims to bring the the powerful Xapian search engine to the excellent Haystack API for Django.
+
 [[Installation]]
