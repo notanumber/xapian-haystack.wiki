@@ -1,4 +1,1 @@
-Installation:
-* Copy xapian_backend.py into haystack/backends/
-* Set HAYSTACK_SEARCH_ENGINE = 'xapian' in settings.py
-* Set HAYSTACK_XAPIAN_PATH = '/path/to/create/your/indexes/'
+[[Installation]]
