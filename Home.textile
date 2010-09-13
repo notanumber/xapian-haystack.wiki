@@ -1,3 +1,3 @@
-xapian-haystack aims to bring the the powerful "Xapian":http://www.xapian.org/ search engine to the excellent "Haystack":http://haystacksearch.org/ API for Django.
+xapian-haystack aims to bring the the powerful "Xapian":http://www.xapian.org/ search engine to the excellent "Haystack":http://haystacksearch.org/ API for "Django":http://docs.djangoproject.com/.
 
 [[Installation]]
