@@ -1,0 +1,35 @@
+Most faceting will work as described in the Haystack documentation with the exception of <code>date_facet</code>.
+
+xapian-haystack employs a custom format for the <code>gap</code> parameter where <code>gap</code> is a string with a unit of time and optional value seperated by an '=' operator.
+
+For example:
+
+<pre>
+<code>
+# Facet every seven days
+SearchQuerySet().filter(content='foo').date_facet('pub_date', start_date=datetime.date(2009, 6, 7), end_date=datetime.date(2009, 7, 7), gap='days=7')
+</code>
+</pre>
+
+or
+
+<pre>
+<code>
+# Facet every month
+SearchQuerySet().filter(content='foo').date_facet('pub_date', start_date=datetime.date(2009, 6, 7), end_date=datetime.date(2009, 7, 7), gap='month')
+</code>
+</pre>
+
+The gap can be any *one* of the following:
+    * year
+    * years
+    * month
+    * months
+    * day
+    * days
+    * hour
+    * hours
+    * minute
+    * minutes
+    * second
+    * seconds
