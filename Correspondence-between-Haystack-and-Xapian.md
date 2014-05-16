@@ -1,4 +1,3 @@
-# Correspondence between Haystack and Xapian
 Xapian-Haystack has to perform a correspondence between a query constructed in Haystack into a Xapian query.
 This page explains in detail the correspondence Xapian-Haystack uses.
 
