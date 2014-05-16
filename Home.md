@@ -1,0 +1,1 @@
+Xapian-haystack aims to bring the powerful [Xapian](http://www.xapian.org/) search engine to the [Haystack](http://haystacksearch.org/) search API for [Django](http://docs.djangoproject.com/).
