@@ -1,4 +1,4 @@
-This page explains in detail the correspondence Xapian-Haystack performs between a query constructed in Haystack into a Xapian query.
+This page explains in detail the correspondence Xapian-Haystack does between a query constructed in Haystack into a Xapian query.
 
 ### Notation
 * Unstemmed term: a single word;
