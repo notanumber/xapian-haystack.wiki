@@ -1,5 +1,0 @@
-The easiest way to test xapian-haystack is to symlink or copy the ``xapian_haystack/tests`` folder into the haystack/tests folder so that it resides at the same level as ``solr_tests`` and ``whoosh_tests``
-
-Once this is done, the tests can be executed in a similar fashion as the rest of the Haystack test-suite:
-
-bc. django-admin.py test xapian_tests --settings=xapian_settings
