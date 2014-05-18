@@ -12,4 +12,4 @@ This page documents the main changes delivered on the different releases of Xapi
 * Deprecate datetime.microseconds indexation; details in [#126](https://github.com/notanumber/xapian-haystack/issues/126)
 
 #### Haystack support
-Xapian-Haystack no longer officially supports Haystack 1.X.
+Xapian-Haystack no longer supports Haystack 1.X.
