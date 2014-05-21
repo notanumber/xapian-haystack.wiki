@@ -1,0 +1,1 @@
+This page describes how Xapian-Haystack indexes Haystack data.
