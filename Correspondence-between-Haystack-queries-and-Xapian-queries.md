@@ -1,4 +1,4 @@
-This page describes the correspondence Xapian-Haystack does between a query constructed in Haystack and a Xapian query.
+This page describes the correspondence Xapian-Haystack does between a query constructed in Haystack and a Xapian query. For how Xapian-Haystack builds the index out of the Haystack fields, see [here](https://github.com/notanumber/xapian-haystack/wiki/Correspondence-between-Haystack-fields-and-Xapian-index).
 
 ### Notation
 * (unstemmed) term: a single word
