@@ -4,7 +4,7 @@ In Xapian, a document is a set of terms which optionally stores the positions (i
 
 The objective of this page is to explain how this is done.
 
-## Index
+## Indexing
 #### Notation
 
 XH uses 4 different ways to index a term:
