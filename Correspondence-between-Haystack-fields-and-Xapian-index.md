@@ -39,17 +39,17 @@ With the above notation, we can now describe how XH creates the index:
 
 * `text`: indexed by splitting the string into terms and index each term using the 4 items described above. During this process XH tells Xapian to store the positional information of each term in the document. This way, users can use the `__exact` with full sentences.
 
-* `date`: indexed by converting it to a term (`%Y-%m-%d`) and store it using item 1. and 3.
-
 * `datetime`: indexed by converting it to two terms (`%Y-%m-%d %H:%m:%s`) and store them using item 1. and 3.
 
-* `integer`: indexed by converting it to a float (`%d`) and store it using item 1. and 3. Xapian stores the positional information of these terms.
+* `date`: indexed by converting it to a term (`%Y-%m-%d`) and store it using item 1. and 3.
+
+* `integer`: same as above with `%d`.
 
 * `float`: same as above with `%f`.
 
 * `multivalued`: they are always type `text`, so we use the recipe for `text` on each value of the multivalued.
 
-Besides these fields, XH has 3 "private" fields:
+Besides the fields on the SearchIndex, XH has 3 "private" fields:
 * `id`: a unique identifier of the document:
     * Indexed as: `Q<app_name>.<model_name>.<instance_pk>`
     * Example: `Qmyapp.book.1`
@@ -72,12 +72,12 @@ class DocumentIndex(indexes.SearchIndex):
     pub_date = indexes.DateField()
 ```
 
-and let's say we have on instance with
+and let's say we have one instance with
 * `title='this is happiness'`
 * `text='this is a text'`
 * `pub_date=datetime(2010, 2, 2, 12, 4, 2)`
 
-and the Django model is a `Document` in app `library` and the instance's primary key is `1`.
+the Django model is a `Document` in app `library` and the instance's primary key is `1`.
 
 After indexing, the terms in the Xapin document respective to this instance are:
 
@@ -89,7 +89,7 @@ this Zthis is Zis a Za text Ztext happiness Zhappi 2010-02-02 12:04:02 [repeat w
 #### Other technicalities
 * Fields of type `text` that have more than one term (e.g. `'this car'`) are added a term `'^'` in the beginning and a `'$'` in the end, thus being effectively indexed as the string `'^ this car $'`. This is intended to make `__exact` queries to work as expected: exact `summary__exact='this car'` matches `'this car'` but not `'in this car'`. More information can be found on [wiki entry on queries](https://github.com/notanumber/xapian-haystack/wiki/Correspondence-between-Haystack-queries-and-Xapian-queries).
 
-* Fields with a single term (e.g. `'car'`) are also indexed as `^<term>$` (e.g. `'^car$`). This is intended to  allow exact matches on fields with only one term (e.g. integers).
+* Fields with a single term (e.g. `'car'`) are indexed as `^<term>$` (e.g. `'^car$`). This is intended to  allow exact matches on fields with only one term (e.g. integers).
 
 ## Values and Slots
 Besides terms, a document also has "slots" that can hold "values". Values are not indexed and are used for e.g. sorting results or faceting.
