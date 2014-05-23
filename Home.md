@@ -7,13 +7,15 @@ Xapian-haystack aims to bring [Xapian](http://www.xapian.org/) search engine to 
 * Indexing
     * fields: `BooleanField`, `CharField`, `FloatField`, `DateField`, `DateTimeField`, `MultivaluedField`, `DecimalField`
     * spelling suggestions, word stems (multiple languages), literal words (e.g. url addresses)
+    * Boost of fields
 * Search
     * `content` search in full document
     * search by fields
     * filtered search (`__contains`, `__in`, `__exact`, `__startswith`, all comparisons)
+    * Boost of terms
 * Results
     * sort by field value, sort by score
-    * custom Result classes
+    * custom result classes
 * Aggregation (facets)
     * computed in Xapian: facets
     * computed in Python: date facets, query facets, multivalued facets
