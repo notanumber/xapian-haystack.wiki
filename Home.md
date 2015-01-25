@@ -11,6 +11,7 @@ Xapian-haystack aims to bring [Xapian](http://www.xapian.org/) search engine to 
     * search by fields
     * filtered search (`__contains`, `__in`, `__exact`, `__startswith`, all comparisons)
     * boost of terms
+    * EdgeNgram and Ngram
 * Results
     * sort by field value, sort by score
     * custom result classes
@@ -23,5 +24,4 @@ Apart from `__contains`, filters work in the same way as Django. `__contains` ha
 #### Haystack features not supported
 
 * Highlight (see issue #34)
-* EdgeNgram and Ngram (see issue #117)
 * Spatial search (not supported)
