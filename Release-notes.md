@@ -9,7 +9,7 @@ This page documents the main changes delivered on the different releases of Xapi
 
 * Support for facets on the Xapian side: Non-ranged facets are now computed directly in Xapian; see #56.
 
-* [Support](http://www.faqtory.co/sky/) for Python 3: Xapian-Haystack now supports both Python2.7.3+ and Python3.2+; see #128.
+* Support for Python 3: Xapian-Haystack now supports both Python2.7.3+ and Python3.2+; see #128.
 
 #### Deprecations
 * Deprecate datetime.microseconds indexation; details in [#126](https://github.com/notanumber/xapian-haystack/issues/126)
